@@ -1,0 +1,981 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>火兔体育直播在线观看_高清体育赛事直播平台_火兔体育在线观看指南</title>
+<meta name="description" content="火兔体育直播在线观看指南，聚合足球篮球网球等热门赛事高清直播入口，讲解观看方法、画质选择、赛程查询与多端同步体验。">
+<meta name="keywords" content="火兔体育直播在线观看,体育直播,高清赛事,在线观看,火兔体育">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#ff4d3d;
+  --brand-deep:#c62f24;
+  --brand-soft:#ffe9e6;
+  --accent:#1f8a70;
+  --ink:#1b1f26;
+  --ink-2:#3d4653;
+  --ink-3:#6b7684;
+  --line:#e3e7ee;
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,31,38,.08);
+  --shadow-hover:0 16px 40px rgba(198,47,36,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- 顶部导航 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.22rem;letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#ff8a5c);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(255,77,61,.35);
+}
+.logo span{color:var(--brand-deep)}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{
+  padding:8px 13px;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 3px rgba(255,77,61,.35)}
+.nav-cta{
+  background:var(--brand);color:#fff!important;padding:9px 18px!important;border-radius:999px!important;
+  font-weight:700;box-shadow:0 8px 18px rgba(255,77,61,.28);
+}
+.nav-cta:hover{background:var(--brand-deep)!important;color:#fff!important}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger i{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 420px at 82% 8%,rgba(255,138,92,.42),transparent 62%),
+    radial-gradient(700px 400px at 8% 90%,rgba(31,138,112,.42),transparent 60%),
+    linear-gradient(150deg,#19202b 0%,#2a1a1d 48%,#3a1d19 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:
+    repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 74px),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 1px,transparent 1px 74px);
+  opacity:.5;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center;padding:74px 0 86px}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.22);padding:6px 15px;border-radius:999px;
+  font-size:.82rem;letter-spacing:.6px;margin-bottom:20px;
+}
+.badge b{color:#ffb1a5;font-weight:700}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.85rem);line-height:1.28;letter-spacing:-.5px;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:#ffb1a5;position:relative;white-space:nowrap}
+.hero p.lead{color:#d5dae3;font-size:1.02rem;max-width:36em;margin-bottom:28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;
+  font-weight:700;font-size:.97rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#ff7a4a);color:#fff;box-shadow:0 12px 26px rgba(255,77,61,.36)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(255,77,61,.44)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 4px rgba(255,177,165,.55)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:34px}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;letter-spacing:-.5px}
+.hero-stats div span{font-size:.82rem;color:#b6bdc9;letter-spacing:.4px}
+.hero-card{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.42);
+  border:1px solid rgba(255,255,255,.14);
+}
+.hero-card img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-card-tag{
+  position:absolute;top:14px;left:14px;background:rgba(17,20,26,.72);backdrop-filter:blur(6px);
+  color:#fff;font-size:.78rem;padding:6px 13px;border-radius:999px;display:flex;align-items:center;gap:7px;
+}
+.dot-live{width:8px;height:8px;border-radius:50%;background:#ff4d3d;box-shadow:0 0 0 0 rgba(255,77,61,.7);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(255,77,61,0)}100%{box-shadow:0 0 0 0 rgba(255,77,61,0)}}
+.hero-card-body{
+  position:absolute;left:0;right:0;bottom:0;padding:44px 20px 18px;
+  background:linear-gradient(transparent,rgba(10,12,16,.9));
+}
+.hero-card-body strong{display:block;font-size:1.02rem}
+.hero-card-body small{color:#c3cad5;font-size:.8rem}
+
+/* ---------- 通用区块 ---------- */
+section{padding:78px 0}
+.sec-head{max-width:760px;margin-bottom:44px}
+.sec-kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--brand-deep);
+  background:var(--brand-soft);padding:5px 13px;border-radius:999px;margin-bottom:14px;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:-.4px;line-height:1.35;margin-bottom:12px}
+.sec-head p{color:var(--ink-3);font-size:.98rem}
+
+/* ---------- 赛事 & 筛选 ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 16px;margin-bottom:26px;box-shadow:var(--shadow);
+}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-family:inherit;
+  padding:8px 16px;border-radius:999px;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:.2s;
+}
+.tab:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.tab:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(255,77,61,.3)}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(255,77,61,.32)}
+.search-box{display:flex;align-items:center;gap:8px;position:relative}
+.search-box input{
+  font-family:inherit;font-size:.9rem;padding:9px 14px 9px 36px;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);width:230px;transition:.2s;
+}
+.search-box input::placeholder{color:#a4adba}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(255,77,61,.16)}
+.search-ico{position:absolute;left:13px;color:#9aa4b2;font-size:.9rem;pointer-events:none}
+.no-result{display:none;text-align:center;color:var(--ink-3);padding:34px 0;font-size:.95rem}
+
+.match-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.match-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.match-card:hover,.match-card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#ffc4bc}
+.match-thumb{position:relative;overflow:hidden}
+.match-thumb img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.match-card:hover .match-thumb img{transform:scale(1.06)}
+.tag-live{
+  position:absolute;top:12px;left:12px;background:rgba(198,47,36,.92);color:#fff;
+  font-size:.74rem;font-weight:700;padding:4px 10px;border-radius:6px;letter-spacing:.5px;
+}
+.tag-time{
+  position:absolute;bottom:12px;right:12px;background:rgba(17,20,26,.76);color:#fff;
+  font-size:.74rem;padding:4px 10px;border-radius:6px;backdrop-filter:blur(4px);
+}
+.match-body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+.match-body h3{font-size:1.02rem;margin-bottom:8px;line-height:1.45}
+.match-body p{color:var(--ink-3);font-size:.87rem;flex:1}
+.match-meta{display:flex;align-items:center;justify-content:space-between;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line)}
+.match-meta small{color:var(--ink-3);font-size:.8rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;
+  font-size:.82rem;font-family:inherit;cursor:pointer;color:var(--ink-2);display:inline-flex;align-items:center;gap:6px;
+  transition:.2s;font-weight:600;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.like-btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(255,77,61,.3)}
+.like-btn.liked{background:var(--brand-soft);border-color:#ffb3a8;color:var(--brand-deep)}
+.like-btn.liked .hrt{animation:pop .32s ease}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.4)}100%{transform:scale(1)}}
+
+/* ---------- 观看指南 ---------- */
+.guide{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.guide-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.guide h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-bottom:16px;line-height:1.35}
+.guide p{color:var(--ink-2);margin-bottom:14px;font-size:.97rem}
+.guide-list{display:grid;gap:14px;margin-top:26px}
+.guide-item{
+  display:flex;gap:14px;background:var(--bg);border:1px solid var(--line);
+  border-radius:14px;padding:16px 18px;transition:.25s;
+}
+.guide-item:hover{background:#fff;border-color:#ffc4bc;box-shadow:var(--shadow);transform:translateX(4px)}
+.guide-num{
+  flex:0 0 auto;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#ff8a5c);color:#fff;font-weight:800;font-size:.88rem;
+}
+.guide-item strong{display:block;font-size:.96rem;margin-bottom:2px}
+.guide-item span{color:var(--ink-3);font-size:.86rem}
+.guide-visual{border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(27,31,38,.16);position:relative}
+.guide-visual img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.guide-float{
+  position:absolute;left:18px;bottom:18px;right:18px;background:rgba(255,255,255,.95);
+  border-radius:14px;padding:14px 16px;box-shadow:0 10px 26px rgba(0,0,0,.14);
+  display:flex;align-items:center;gap:12px;backdrop-filter:blur(6px);
+}
+.guide-float .gf-ico{
+  width:40px;height:40px;flex:0 0 auto;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.1rem;
+}
+.guide-float strong{display:block;font-size:.9rem}
+.guide-float small{color:var(--ink-3);font-size:.78rem}
+
+/* ---------- 栏目特色 ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;
+  box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;
+}
+.feature:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.feature .f-ico{
+  width:50px;height:50px;border-radius:14px;display:grid;place-items:center;font-size:1.28rem;
+  background:linear-gradient(135deg,var(--brand-soft),#fff0e9);color:var(--brand-deep);margin-bottom:18px;
+}
+.feature h3{font-size:1.05rem;margin-bottom:9px}
+.feature p{color:var(--ink-3);font-size:.9rem}
+
+/* ---------- 赛程资讯 ---------- */
+.news{background:#fff;border-top:1px solid var(--line)}
+.news-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:46px}
+.news-main{display:flex;flex-direction:column}
+.news-hero{border-radius:18px;overflow:hidden;position:relative;margin-bottom:22px;box-shadow:var(--shadow)}
+.news-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.news-hero:hover img{transform:scale(1.04)}
+.news-hero-cap{position:absolute;left:0;right:0;bottom:0;padding:50px 22px 18px;background:linear-gradient(transparent,rgba(12,15,20,.92));color:#fff}
+.news-hero-cap h3{font-size:1.12rem;line-height:1.45;margin-bottom:6px}
+.news-hero-cap small{color:#c9d0da;font-size:.8rem}
+.news-list{display:grid;gap:14px}
+.news-item{
+  display:grid;grid-template-columns:96px 1fr;gap:14px;background:var(--bg);
+  border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.25s;
+}
+.news-item:hover{border-color:#ffc4bc;background:#fff;box-shadow:var(--shadow);transform:translateX(3px)}
+.news-item img{width:100%;height:100%;min-height:82px;object-fit:cover}
+.news-item .ni-body{padding:12px 14px 12px 0}
+.news-item h4{font-size:.94rem;line-height:1.5;margin-bottom:4px}
+.news-item small{color:var(--ink-3);font-size:.78rem}
+.side-box{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;margin-bottom:20px;
+}
+.side-box h3{font-size:1.02rem;margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.side-box h3::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--brand)}
+.rank-list li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--line);font-size:.9rem}
+.rank-list li:last-child{border-bottom:none}
+.rank-list .rk{
+  flex:0 0 auto;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;
+  font-size:.74rem;font-weight:800;background:#eef1f6;color:var(--ink-3);
+}
+.rank-list li:nth-child(1) .rk{background:var(--brand);color:#fff}
+.rank-list li:nth-child(2) .rk{background:#ffb1a5;color:#7a1c13}
+.rank-list li:nth-child(3) .rk{background:#ffd9d2;color:#8f3a2c}
+.rank-list a:hover{color:var(--brand-deep)}
+.tip-box{background:linear-gradient(140deg,#fff6f4,#ffe9e6);border:1px solid #ffd4cd}
+.tip-box p{font-size:.88rem;color:var(--ink-2)}
+
+/* ---------- FAQ ---------- */
+.faq{background:#fff;border-top:1px solid var(--line)}
+.faq-wrap{max-width:860px;margin:0 auto;display:grid;gap:14px}
+.faq-item{background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.25s}
+.faq-item[open]{background:#fff;border-color:#ffc4bc;box-shadow:var(--shadow)}
+.faq-item summary{
+  cursor:pointer;padding:18px 22px;font-weight:700;font-size:.97rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:focus-visible{outline:none;box-shadow:inset 0 0 0 3px rgba(255,77,61,.3);border-radius:14px}
+.faq-item summary::after{
+  content:"+";font-size:1.3rem;color:var(--brand-deep);font-weight:400;transition:transform .25s;flex:0 0 auto;
+}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item p{padding:0 22px 20px;color:var(--ink-3);font-size:.9rem}
+
+/* ---------- 订阅 / 评论 ---------- */
+.join{background:linear-gradient(150deg,#19202b,#2a1a1d 60%,#3a1d19);color:#fff;position:relative;overflow:hidden}
+.join::before{
+  content:"";position:absolute;width:460px;height:460px;border-radius:50%;right:-140px;top:-160px;
+  background:radial-gradient(circle,rgba(255,77,61,.34),transparent 68%);
+}
+.join-inner{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.join h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin-bottom:14px}
+.join p{color:#ccd2dc;font-size:.96rem;margin-bottom:22px}
+.copy-row{display:flex;flex-wrap:wrap;gap:10px}
+.copy-link{
+  flex:1;min-width:220px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  color:#fff;border-radius:12px;padding:12px 16px;font-size:.88rem;font-family:inherit;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;transition:.2s;
+}
+.copy-link:hover{background:rgba(255,255,255,.18)}
+.copy-link:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(255,177,165,.5)}
+.copy-link span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.copy-link b{flex:0 0 auto;font-size:.8rem;color:#ffb1a5}
+.comment-box{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:18px;padding:24px;backdrop-filter:blur(8px);
+}
+.comment-box h3{font-size:1rem;margin-bottom:14px}
+.comment-box textarea{
+  width:100%;font-family:inherit;font-size:.9rem;resize:vertical;min-height:84px;
+  padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.2);
+  background:rgba(255,255,255,.94);color:var(--ink);
+}
+.comment-box textarea:focus{outline:none;border-color:#ffb1a5;box-shadow:0 0 0 3px rgba(255,77,61,.28)}
+.comment-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;flex-wrap:wrap}
+.comment-actions small{color:#b6bdc9;font-size:.78rem}
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,24px);z-index:200;
+  background:rgba(20,24,31,.94);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.88rem;box-shadow:0 14px 34px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;border:1px solid rgba(255,255,255,.14);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 页脚 ---------- */
+footer{background:#141920;color:#9aa4b2;padding:56px 0 26px;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px;margin-bottom:38px}
+.foot-brand .logo{color:#fff;margin-bottom:12px}
+.foot-brand p{color:#8b95a3;line-height:1.85;max-width:32em}
+.foot-col h4{color:#fff;font-size:.92rem;margin-bottom:14px;letter-spacing:.4px}
+.foot-col li{margin-bottom:9px}
+.foot-col a{color:#9aa4b2;transition:color .2s}
+.foot-col a:hover,.foot-col a:focus-visible{color:#ffb1a5;outline:none}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;color:#77808d;font-size:.8rem}
+.back-top{
+  position:fixed;right:22px;bottom:26px;z-index:80;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 12px 26px rgba(255,77,61,.38);opacity:0;pointer-events:none;transform:translateY(14px);
+  transition:.3s;display:grid;place-items:center;
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.back-top:hover{background:var(--brand-deep)}
+.back-top:focus-visible{outline:none;box-shadow:0 0 0 4px rgba(255,177,165,.55)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:38px;padding:56px 0 66px}
+  .hero-card{max-width:560px}
+  .match-grid,.feature-grid{grid-template-columns:repeat(2,1fr)}
+  .guide-grid,.news-grid,.join-inner{grid-template-columns:1fr;gap:36px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:28px}
+  section{padding:60px 0}
+}
+@media (max-width:768px){
+  .nav{height:60px}
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;top:60px;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;gap:2px;padding:10px 14px 16px;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 26px rgba(27,31,38,.1);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 14px;border-radius:10px}
+  .nav-cta{text-align:center;margin-top:6px}
+  .hero-stats{gap:24px}
+  .hero-stats div strong{font-size:1.24rem}
+  .match-grid,.feature-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{width:100%}
+  .search-box input{width:100%}
+  .btn{padding:12px 20px;font-size:.92rem}
+  .sec-head{margin-bottom:30px}
+  .foot-grid{grid-template-columns:1fr;gap:26px}
+  section{padding:48px 0}
+  .toast{left:16px;right:16px;bottom:20px;transform:translateY(24px);text-align:center}
+  .toast.show{transform:translateY(0)}
+  .back-top{right:14px;bottom:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 导航 -->
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="火兔体育直播在线观看首页">
+      <span class="logo-mark" aria-hidden="true">火</span>
+      <span>火兔体育</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#matches">热门赛事</a>
+      <a href="#guide">观看指南</a>
+      <a href="#features">栏目特色</a>
+      <a href="#news">赛程资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join" class="nav-cta">立即观看</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="badge"><b>LIVE</b> 火兔体育直播在线观看 · 高清稳定通道</span>
+      <h1>火兔体育直播在线观看<br><em>每一场热爱</em>都不掉线</h1>
+      <p class="lead">围绕火兔体育直播在线观看的完整入口与使用说明，覆盖足球、篮球、网球、羽毛球等热门项目，提供画质选择、赛程提醒与多端同步观看方案，让体育迷随时找到想看的那一场。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#matches">查看今日热门赛事 →</a>
+        <a class="btn btn-ghost" href="#guide">了解观看方法</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>120+</strong><span>每日在线场次</span></div>
+        <div><strong>1080P</strong><span>高清画质支持</span></div>
+        <div><strong>4 端</strong><span>手机电脑平板电视</span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=900&q=70" alt="火兔体育直播在线观看 绿茵球场夜景与看台灯光" width="900" height="620" loading="eager">
+      <span class="hero-card-tag"><span class="dot-live" aria-hidden="true"></span>正在直播 · 足球</span>
+      <div class="hero-card-body">
+        <strong>夜场焦点战 · 高清解说同步</strong>
+        <small>火兔体育直播在线观看 · 比赛日 20:00 开播</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 热门赛事 -->
+<section id="matches">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">MATCHES</span>
+      <h2>今日热门赛事与火兔体育直播在线观看入口</h2>
+      <p>按项目与关键词快速筛选，点击标签切换分类，或直接搜索球队、赛事名称，找到对应的直播介绍与开播时间。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="tabs" role="tablist" aria-label="赛事分类筛选">
+        <button class="tab active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="tab" data-filter="足球" role="tab" aria-selected="false">足球</button>
+        <button class="tab" data-filter="篮球" role="tab" aria-selected="false">篮球</button>
+        <button class="tab" data-filter="网球" role="tab" aria-selected="false">网球</button>
+        <button class="tab" data-filter="羽毛球" role="tab" aria-selected="false">羽毛球</button>
+      </div>
+      <div class="search-box">
+        <span class="search-ico" aria-hidden="true">🔍</span>
+        <label class="sr-only" for="matchSearch">搜索赛事</label>
+        <input id="matchSearch" type="search" placeholder="搜索球队或赛事名称" autocomplete="off">
+      </div>
+    </div>
+
+    <div class="match-grid" id="matchGrid">
+      <article class="match-card" data-cat="足球" data-key="城市联赛 焦点战 足球">
+        <div class="match-thumb">
+          <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=640&q=70" alt="火兔体育直播在线观看 城市足球联赛焦点战现场" loading="lazy" width="640" height="360">
+          <span class="tag-live">直播中</span><span class="tag-time">20:00</span>
+        </div>
+        <div class="match-body">
+          <h3>城市足球联赛 · 焦点对决</h3>
+          <p>两队近期状态相近，中场对抗与边路速度是看点，火兔体育直播在线观看提供多路解说与实时数据叠加。</p>
+          <div class="match-meta">
+            <small>足球 · 高清 1080P</small>
+            <button class="like-btn" aria-pressed="false"><span class="hrt" aria-hidden="true">♥</span> <span class="cnt">328</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="match-card" data-cat="篮球" data-key="职业篮球 常规赛 篮球">
+        <div class="match-thumb">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=640&q=70" alt="火兔体育直播在线观看 职业篮球常规赛现场画面" loading="lazy" width="640" height="360">
+          <span class="tag-live">直播中</span><span class="tag-time">19:30</span>
+        </div>
+        <div class="match-body">
+          <h3>职业篮球常规赛 · 南北对话</h3>
+          <p>外线手感与篮板保护决定走势，火兔体育直播在线观看同步技术统计，暂停与节间提供战术复盘。</p>
+          <div class="match-meta">
+            <small>篮球 · 高清 1080P</small>
+            <button class="like-btn" aria-pressed="false"><span class="hrt" aria-hidden="true">♥</span> <span class="cnt">512</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="match-card" data-cat="网球" data-key="网球 巡回赛 单打 网球">
+        <div class="match-thumb">
+          <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&w=640&q=70" alt="火兔体育直播在线观看 网球巡回赛单打对决" loading="lazy" width="640" height="360">
+          <span class="tag-live">直播中</span><span class="tag-time">21:00</span>
+        </div>
+        <div class="match-body">
+          <h3>网球巡回赛 · 硬地单打</h3>
+          <p>底线相持与发球局保发效率是胜负关键，火兔体育直播在线观看提供回合回放与球速参考数据。</p>
+          <div class="match-meta">
+            <small>网球 · 高清 1080P</small>
+            <button class="like-btn" aria-pressed="false"><span class="hrt" aria-hidden="true">♥</span> <span class="cnt">196</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="match-card" data-cat="羽毛球" data-key="羽毛球 团体赛 混双 羽毛球">
+        <div class="match-thumb">
+          <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=640&q=70" alt="火兔体育直播在线观看 羽毛球团体赛混双比赛" loading="lazy" width="640" height="360">
+          <span class="tag-live">即将开始</span><span class="tag-time">21:30</span>
+        </div>
+        <div class="match-body">
+          <h3>羽毛球团体赛 · 混合双打</h3>
+          <p>网前封网与后场突击节奏极快，火兔体育直播在线观看支持逐分比分提醒，不错过关键分。</p>
+          <div class="match-meta">
+            <small>羽毛球 · 高清 720P</small>
+            <button class="like-btn" aria-pressed="false"><span class="hrt" aria-hidden="true">♥</span> <span class="cnt">143</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="match-card" data-cat="足球" data-key="青年足球 邀请赛 足球">
+        <div class="match-thumb">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=640&q=70" alt="火兔体育直播在线观看 青年足球邀请赛比赛画面" loading="lazy" width="640" height="360">
+          <span class="tag-live">明日</span><span class="tag-time">15:00</span>
+        </div>
+        <div class="match-body">
+          <h3>青年足球邀请赛 · 小组赛</h3>
+          <p>年轻球员的体能与传控意识值得关注，火兔体育直播在线观看提供赛前阵容与球员数据预览。</p>
+          <div class="match-meta">
+            <small>足球 · 高清 720P</small>
+            <button class="like-btn" aria-pressed="false"><span class="hrt" aria-hidden="true">♥</span> <span class="cnt">87</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="match-card" data-cat="篮球" data-key="三人篮球 街头 篮球">
+        <div class="match-thumb">
+          <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=640&q=70" alt="火兔体育直播在线观看 三人篮球街头赛现场" loading="lazy" width="640" height="360">
+          <span class="tag-live">明日</span><span class="tag-time">18:30</span>
+        </div>
+        <div class="match-body">
+          <h3>三人篮球 · 街头挑战赛</h3>
+          <p>节奏紧凑、对抗激烈，火兔体育直播在线观看以竖屏与横屏双模式适配移动端观看。</p>
+          <div class="match-meta">
+            <small>篮球 · 高清 720P</small>
+            <button class="like-btn" aria-pressed="false"><span class="hrt" aria-hidden="true">♥</span> <span class="cnt">231</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="no-result" id="noResult">未找到匹配的赛事，换个球队或项目名称试试。</p>
+  </div>
+</section>
+
+<!-- 观看指南 -->
+<section id="guide" class="guide">
+  <div class="wrap guide-grid">
+    <div>
+      <span class="sec-kicker">GUIDE</span>
+      <h2>火兔体育直播在线观看的四个准备步骤</h2>
+      <p>很多观众第一次接触在线赛事观看时，最关心的是入口是否清晰、画质是否稳定、是否支持手机与电脑同步。以下步骤围绕火兔体育直播在线观看的常见使用场景整理，帮助你在开赛前完成准备。</p>
+      <p>建议在比赛开始前 10 到 15 分钟进入页面，确认网络与音量设置，并提前选择好想看的项目分类，避免开场后手忙脚乱。</p>
+      <div class="guide-list">
+        <div class="guide-item">
+          <span class="guide-num">1</span>
+          <div><strong>确认赛事与开播时间</strong><span>通过赛事列表查看项目、对阵与时间，火兔体育直播在线观看页面会标注直播中与即将开始的场次。</span></div>
+        </div>
+        <div class="guide-item">
+          <span class="guide-num">2</span>
+          <div><strong>选择合适画质</strong><span>网络稳定时可选高清，移动数据环境建议切换流畅模式，减少缓冲与等待。</span></div>
+        </div>
+        <div class="guide-item">
+          <span class="guide-num">3</span>
+          <div><strong>多端同步与提醒</strong><span>手机、平板、电脑均可查看同一场赛事，收藏喜欢的项目后更容易在首页找到更新。</span></div>
+        </div>
+        <div class="guide-item">
+          <span class="guide-num">4</span>
+          <div><strong>关注赛后数据回顾</strong><span>直播结束后可回看关键回合与技术统计，方便复盘比赛走势与球员表现。</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="guide-visual">
+      <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=820&q=70" alt="火兔体育直播在线观看 观众在屏幕前观看体育赛事的场景" loading="lazy" width="820" height="700">
+      <div class="guide-float">
+        <span class="gf-ico" aria-hidden="true">▶</span>
+        <div><strong>开播提醒已开启</strong><small>火兔体育直播在线观看 · 赛前 5 分钟提示</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 栏目特色 -->
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">FEATURES</span>
+      <h2>围绕火兔体育直播在线观看的体验细节</h2>
+      <p>从画质到数据，从移动端到桌面端，把观看过程中容易忽略的小问题提前处理，让注意力回到比赛本身。</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature">
+        <div class="f-ico" aria-hidden="true">🎥</div>
+        <h3>多画质自适应</h3>
+        <p>根据当前网络状况匹配清晰度，火兔体育直播在线观看在弱网环境下优先保证流畅度，减少卡顿打断观赛节奏。</p>
+      </article>
+      <article class="feature">
+        <div class="f-ico" aria-hidden="true">📊</div>
+        <h3>实时数据叠加</h3>
+        <p>比分、控球、投篮命中率等数据在直播画面旁同步呈现，帮助理解场上局势，不必频繁切换页面查询。</p>
+      </article>
+      <article class="feature">
+        <div class="f-ico" aria-hidden="true">📱</div>
+        <h3>移动端优先布局</h3>
+        <p>手机端采用竖屏与横屏双模式，按钮触控区域更大，通勤路上也能顺畅完成火兔体育直播在线观看。</p>
+      </article>
+      <article class="feature">
+        <div class="f-ico" aria-hidden="true">🔔</div>
+        <h3>赛程提醒与收藏</h3>
+        <p>收藏常看的球队或项目后，重要场次会以明显标识出现，避免错过关键对决与决赛阶段。</p>
+      </article>
+      <article class="feature">
+        <div class="f-ico" aria-hidden="true">🧭</div>
+        <h3>清晰的信息层级</h3>
+        <p>赛事按项目分类整理，标题、时间与状态一目了然，新用户也能快速理解火兔体育直播在线观看的页面结构。</p>
+      </article>
+      <article class="feature">
+        <div class="f-ico" aria-hidden="true">🛡️</div>
+        <h3>观看环境提示</h3>
+        <p>页面提供网络与设备建议，提醒使用稳定网络与正规浏览器访问，保障观看过程的连续性与舒适度。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 赛程资讯 -->
+<section id="news" class="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">NEWS</span>
+      <h2>赛程观察与火兔体育直播在线观看资讯</h2>
+      <p>整理近期关注度较高的项目动态、赛程变化与观赛提示，帮助你安排观看时间与关注重点。</p>
+    </div>
+    <div class="news-grid">
+      <div class="news-main">
+        <article class="news-hero">
+          <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=900&q=70" alt="火兔体育直播在线观看 体育场馆观众席与灯光氛围" loading="lazy" width="900" height="506">
+          <div class="news-hero-cap">
+            <h3>赛季进入密集赛程期，多项目同日开赛如何安排观看</h3>
+            <small>赛程观察 · 2026 年 12 月 3 日</small>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=200&q=60" alt="火兔体育直播在线观看 足球训练场边战术板" loading="lazy" width="200" height="140">
+            <div class="ni-body">
+              <h4>足球项目攻防节奏变化，边路推进成为关注焦点</h4>
+              <small>2026-12-02 · 项目解析</small>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?auto=format&fit=crop&w=200&q=60" alt="火兔体育直播在线观看 篮球运动员投篮瞬间" loading="lazy" width="200" height="140">
+            <div class="ni-body">
+              <h4>篮球常规赛外线效率提升，数据面板值得细看</h4>
+              <small>2026-12-02 · 数据观察</small>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=200&q=60" alt="火兔体育直播在线观看 网球场地与球拍特写" loading="lazy" width="200" height="140">
+            <div class="ni-body">
+              <h4>网球硬地赛季发球局保发率，成为比赛走势关键指标</h4>
+              <small>2026-12-01 · 技术观察</small>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1613918431703-aa50889e3be9?auto=format&fit=crop&w=200&q=60" alt="火兔体育直播在线观看 羽毛球双打配合训练" loading="lazy" width="200" height="140">
+            <div class="ni-body">
+              <h4>羽毛球双打配合节奏加快，网前争夺更显重要</h4>
+              <small>2026-11-30 · 项目解析</small>
+            </div>
+          </article>
+        </div>
+      </div>
+      <aside>
+        <div class="side-box">
+          <h3>本周关注榜单</h3>
+          <ul class="rank-list">
+            <li><span class="rk">1</span><a href="#matches">城市足球联赛 · 焦点对决</a></li>
+            <li><span class="rk">2</span><a href="#matches">职业篮球常规赛 · 南北对话</a></li>
+            <li><span class="rk">3</span><a href="#matches">网球巡回赛 · 硬地单打</a></li>
+            <li><span class="rk">4</span><a href="#matches">羽毛球团体赛 · 混合双打</a></li>
+            <li><span class="rk">5</span><a href="#matches">三人篮球 · 街头挑战赛</a></li>
+          </ul>
+        </div>
+        <div class="side-box tip-box">
+          <h3>观看小提示</h3>
+          <p>比赛日高峰时段网络压力较大，建议提前进入火兔体育直播在线观看页面并选择合适画质；使用公共网络时注意个人信息保护，避免在陌生页面输入账号密码。</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="faq">
+  <div class="wrap">
+    <div class="sec-head" style="max-width:860px;margin-left:auto;margin-right:auto">
+      <span class="sec-kicker">FAQ</span>
+      <h2>火兔体育直播在线观看常见问题</h2>
+      <p>关于画质、设备、赛程提醒与观看体验的高频疑问，点击展开查看说明。</p>
+    </div>
+    <div class="faq-wrap">
+      <details class="faq-item" open>
+        <summary>火兔体育直播在线观看支持哪些设备？</summary>
+        <p>页面按响应式标准构建，手机、平板、笔记本与桌面浏览器均可访问。移动端支持竖屏与横屏浏览，桌面端展示更完整的赛事列表与数据信息，可根据使用场景自由选择。</p>
+      </details>
+      <details class="faq-item">
+        <summary>画面出现缓冲或卡顿时怎么办？</summary>
+        <p>先检查当前网络是否稳定，尝试切换到较低画质；关闭后台占用带宽的应用，或重新进入火兔体育直播在线观看页面。高峰时段可稍等片刻再刷新，通常能获得更流畅的体验。</p>
+      </details>
+      <details class="faq-item">
+        <summary>如何及时收到开赛提醒？</summary>
+        <p>在赛事卡片上使用点赞或收藏按钮标记感兴趣的项目，页面会优先展示相关场次。也可以在赛前查看今日赛程列表，提前安排好观看时间。</p>
+      </details>
+      <details class="faq-item">
+        <summary>直播结束后还能看到比赛内容吗？</summary>
+        <p>部分赛事提供赛后关键回合回顾与数据总结，可在赛程资讯中查看项目解析。具体可回顾的内容以页面当时展示为准。</p>
+      </details>
+      <details class="faq-item">
+        <summary>观看时需要注册账号吗？</summary>
+        <p>基础浏览与赛事信息查看无需注册。若需要收藏、提醒等个性化功能，可按页面提示完成操作。请通过正规入口访问，注意保护个人信息。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 加入 / 互动 -->
+<section id="join" class="join">
+  <div class="wrap join-inner">
+    <div>
+      <h2>把火兔体育直播在线观看加入你的观赛清单</h2>
+      <p>复制页面链接分享给一起看球的朋友，或提交你想关注的赛事项目。我们会围绕热门项目持续更新赛程观察与观看指南。</p>
+      <div class="copy-row">
+        <button class="copy-link" id="copyBtn">
+          <span id="copyText">huotu-sports.example/live</span>
+          <b>复制链接</b>
+        </button>
+      </div>
+    </div>
+    <div class="comment-box">
+      <h3>告诉我们你想看的比赛</h3>
+      <label class="sr-only" for="commentInput">评论内容</label>
+      <textarea id="commentInput" placeholder="例如：想多更新一些网球硬地赛事的观看指南……"></textarea>
+      <div class="comment-actions">
+        <small>留言仅作建议参考，请勿填写个人敏感信息</small>
+        <button class="btn btn-primary" id="submitComment" type="button">提交关注</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="logo-mark" aria-hidden="true">火</span><span>火兔体育</span></div>
+        <p>火兔体育直播在线观看指南页，聚合热门体育项目的赛程信息、观看方法与体验提示，帮助体育爱好者高效安排观赛时间。</p>
+      </div>
+      <div class="foot-col">
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#matches">热门赛事</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#features">栏目特色</a></li>
+          <li><a href="#news">赛程资讯</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>热门项目</h4>
+        <ul>
+          <li><a href="#matches">足球赛事直播</a></li>
+          <li><a href="#matches">篮球赛事直播</a></li>
+          <li><a href="#matches">网球赛事直播</a></li>
+          <li><a href="#matches">羽毛球赛事直播</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">画质与网络</a></li>
+          <li><a href="#join">提交关注</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 火兔体育直播在线观看 · 内容为观赛指南与资讯整理</span>
+      <span>建议使用稳定网络与主流浏览器访问</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var cntEl = btn.querySelector('.cnt');
+      var n = parseInt(cntEl.textContent, 10) || 0;
+      cntEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked){ showToast('已加入关注，开赛前将优先展示'); }
+    });
+  });
+
+  /* 分类筛选 + 搜索 */
+  var tabs = document.querySelectorAll('.tab');
+  var cards = document.querySelectorAll('.match-card');
+  var searchInput = document.getElementById('matchSearch');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var key = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || key.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      currentCat = tab.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var text = document.getElementById('copyText').textContent;
+    var url = 'https://' + text.replace(/^https?:\/\//,'');
+    function ok(){ showToast('链接已复制，可以分享给朋友了'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(ok).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); ok(); }
+      catch(err){ showToast('复制失败，请手动选择链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 提交关注 */
+  var commentInput = document.getElementById('commentInput');
+  var submitBtn = document.getElementById('submitComment');
+  submitBtn.addEventListener('click', function(){
+    var v = commentInput.value.trim();
+    if(!v){ showToast('请先写下你想关注的赛事'); commentInput.focus(); return; }
+    commentInput.value = '';
+    showToast('已收到你的关注建议，感谢反馈');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive:true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "火兔体育直播在线观看",
+      "url": "https://huotu-sports.example/live",
+      "description": "火兔体育直播在线观看指南，聚合足球篮球网球羽毛球等热门赛事直播信息与观看方法。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "火兔体育",
+      "url": "https://huotu-sports.example",
+      "description": "火兔体育直播在线观看相关资讯与观赛指南提供方。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "火兔体育直播在线观看支持哪些设备？",
+          "acceptedAnswer": {"@type": "Answer", "text": "页面按响应式标准构建，手机、平板、笔记本与桌面浏览器均可访问，移动端支持竖屏与横屏浏览。"}
+        },
+        {
+          "@type": "Question",
+          "name": "画面出现缓冲或卡顿时怎么办？",
+          "acceptedAnswer": {"@type": "Answer", "text": "检查网络稳定性，切换较低画质，关闭占用带宽的应用后重新进入页面，高峰时段可稍后刷新。"}
+        },
+        {
+          "@type": "Question",
+          "name": "如何及时收到开赛提醒？",
+          "acceptedAnswer": {"@type": "Answer", "text": "使用赛事卡片上的点赞或收藏按钮标记感兴趣的项目，相关场次会优先展示，也可提前查看今日赛程列表。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
